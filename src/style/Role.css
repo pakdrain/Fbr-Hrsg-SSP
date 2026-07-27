@@ -1,0 +1,276 @@
+.roles-container {
+  background-color: #f1f5f9;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.headerrr {
+  padding: 0;
+  width: 100% !important;
+  border-radius: 6px;
+  margin-left: -3% !important;
+  margin-top: -4% !important;
+  margin-bottom: -10px;
+}
+
+/* CARD STYLE WRAPPER */
+.area-card {
+  background-color: #ffffff;
+  padding: 19px;
+  border-radius: 10px;
+  width: 100%;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.08);
+  margin-top: 25px;
+  max-width: 111%;
+  margin-right: auto;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.new-role-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.role-role {
+  padding: 10px;
+  border-radius: 5px;
+  width: 200px !important;
+  margin-bottom: -2% !important;
+}
+
+/* SEARCH SECTION */
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+}
+
+.search-box input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.search-btn {
+  background-color: #00bcd4;
+  border: none;
+  padding: 10px 14px;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* TABLE STYLES */
+.roles-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.roles-table th {
+  background-color: #007bff;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #dee2e6;
+  vertical-align: middle;
+}
+
+.roles-table thead tr:nth-child(2) th {
+  background-color: #0069d9;
+  font-size: 14px;
+  font-weight: 500;
+  height: 40px;
+  vertical-align: bottom;
+}
+
+.specific-permission-header {
+  vertical-align: middle;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.roles-table td {
+  padding: 10px;
+  background-color: white;
+  border: 1px solid #dee2e6;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.roles-table th:nth-child(1),
+.roles-table td:nth-child(1) {
+  width: 40px;
+}
+
+.roles-table th:nth-child(2),
+.roles-table td:nth-child(2) {
+  width: 89px;
+  text-align: left;
+}
+
+.roles-table th:nth-child(3),
+.roles-table td:nth-child(3) {
+    width: 344px;}
+
+.roles-table th:nth-child(n+4),
+.roles-table td:nth-child(n+4) {
+  min-width: 100px;
+}
+
+.roles-table tbody tr:hover {
+  background-color: #eef6ff;
+}
+
+.roles-table tbody tr:nth-child(odd) {
+  background-color: #f6f8fc;
+}
+
+/* NEW ROLE FORM */
+.new-role-form {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* INPUT FIELD (REUSED GLOBALLY) */
+.input-field {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  margin: 6px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* USER DETAILS TABLE (NEWLY ADDED) */
+.user-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.user-details-table th,
+.user-details-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.user-details-table th {
+    background-color: #007bff;
+    color: white;
+}
+
+.user-details-table td input {
+  width: 100%;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Save Action Button in Table */
+.action-btn {
+  padding: 8px 16px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.action-btn:hover {
+  background-color: #218838;
+}
+
+/* Bottom Save/Cancel buttons */
+.role-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.save-role-btn,
+.cancel-role-btn {
+  padding: 10px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: #007AFF;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.save-role-btn:hover,
+.cancel-role-btn:hover {
+  background-color: #005fcc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .role-role,
+  .search-box input {
+    width: 100% !important;
+  }
+
+  .search-box {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .input-field {
+    width: 100%;
+  }
+
+  .roles-table th,
+  .roles-table td,
+  .user-details-table th,
+  .user-details-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .role-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .save-role-btn,
+  .cancel-role-btn {
+    width: 100%;
+  }
+
+  .action-btn {
+    width: 100%;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,296 @@
+/* Container */
+.userlist-container {
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+}
+
+/* Profile Section */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+  z-index: 100;
+}
+
+/* Card Wrapper */
+.userlist-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 25px;
+      margin-top: 4%;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Header with Search + Add Button */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+  gap: 10px;
+  width: 100%;
+}
+
+.header-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.header-section > div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-input {
+  padding: 8px 14px;
+  width: 240px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #ffffff;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+/* Add User Button */
+.add-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 12px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.3s ease;
+}
+.add-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Table Styling */
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.user-table th {
+  background-color: #007bff;
+  color: white;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.user-table td {
+  padding: 12px;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.user-table tr:hover {
+  background-color: #f3f4f6;
+}
+
+/* Action Icons */
+.action-icon {
+  cursor: pointer;
+  margin-right: 10px;
+  font-size: 16px;
+  vertical-align: middle;
+}
+.edit {
+  color: #2563eb !important;
+}
+.delete {
+  color: #ef4444 !important;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Modal Box */
+.modal-box {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+    width: 400px;
+  display: flex;
+  flex-direction: column;
+gap: 6px;
+}
+
+.modal-box h3 {
+  margin: 0 0 5px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Labels and Fields */
+.modal-box label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f2937;
+  gap: 5px;
+}
+
+.modal-box input,
+.modal-box select {
+  padding: 8px 12px;
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Toggle Switch for Active */
+.switch-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+  font-size: 14px;
+  color: #1f2937;
+}
+
+.toggle-wrapper {
+  position: relative;
+  width: 50px;
+  height: 24px;
+}
+
+.toggle-wrapper input[type="checkbox"] {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.switch {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  border-radius: 24px;
+  transition: 0.4s;
+}
+
+.switch::before {
+  content: "";
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  border-radius: 50%;
+  transition: 0.4s;
+}
+
+.toggle-wrapper input:checked + .switch {
+  background-color: #007bff;
+}
+
+.toggle-wrapper input:checked + .switch::before {
+  transform: translateX(26px);
+}
+
+/* Modal Buttons */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.modal-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.modal-actions button:first-child {
+  background-color: #28a745;
+  color: white;
+}
+.modal-actions button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+  .header-section {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .header-section > div {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .search-input,
+  .add-btn {
+    width: 100%;
+  }
+
+  .add-btn {
+    justify-content: center;
+  }
+
+  .userlist-card {
+    padding: 20px;
+    margin: 15px;
+  }
+
+  .modal-box {
+    width: 90%;
+  }
+}

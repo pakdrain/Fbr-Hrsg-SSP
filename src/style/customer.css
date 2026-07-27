@@ -1,0 +1,323 @@
+/* Wrapper for whole customer section */
+.customer-wrapper {
+  max-width: none;
+margin: 38px 25px;
+  padding: 20px;
+  padding-bottom: 100px; /* Prevent form cutoff */
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: auto; /* Allow scroll if needed */
+}
+
+.filter-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-dropdown {
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+
+
+/* Customer Header */
+.customer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.customer-header h2 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.customer-header p {
+  color: #666;
+  flex: 1;
+  padding-left: 15px;
+  padding-top: 6px
+}
+
+.add-btn {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Stats Section */
+.stats-boxes {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.box {
+  flex: 1;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 8px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.box span {
+  display: block;
+  color: #666;
+}
+
+.box strong {
+  font-size: 24px;
+  color: #333;
+}
+
+/* Search Box */
+.search-box {
+  margin: 20px 0;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Customer Table */
+.customer-table {
+  margin-top: 20px;
+}
+
+.customer-table h3 {
+  margin-bottom: 10px;
+  font-size: 21px
+}
+
+.customer-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.customer-table th,
+.customer-table td {
+  border: 1px solid #eee;
+  padding: 8px;
+  text-align: center
+}
+
+.registered {
+  color: green;
+  font-weight: bold;
+}
+
+.actions {
+  font-size: 18px;
+}
+
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.username {
+  font-weight: 500;
+}
+
+.user-role {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+/* Customer Form Styling */
+.customer-form {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 58px 42px;
+  width: 68vw;
+  max-width: 1000px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.customer-form h3 {
+  margin-bottom: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.checkbox-row {
+  margin-bottom: 15px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.reset-btn,
+.create-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.reset-btn {
+  background-color: #f3f3f3;
+}
+
+.create-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+/* Expanded form style — adjusted */
+.customer-form.expanded {
+  height: auto; /* ✅ Remove fixed height */
+  overflow: visible; /* ✅ Allow button and content to be visible */
+}
+
+
+
+
+.hello{
+      height: 56%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+/* 🔷 Topbar Styling for CustomerManager Only */
+.topbar-customer {
+    background: linear-gradient(90deg, #5e2ced, #7c10f7);
+    padding: 10px 51px;
+    color: white;
+    display: flex
+;
+    margin-left: -29%;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    position: sticky;
+    /* top: 0px; */
+    z-index: 1000;
+    height: 60px;
+    box-sizing: border-box;
+}
+
+.topbar-customer .branding .title {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.topbar-customer .branding .subtitle {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.topbar-customer .topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.topbar-customer .ntn-box {
+  background-color: #10b981;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.topbar-customer .profile {
+  background: #0284c7;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.topbar-customer .avatar {
+  font-size: 18px;
+}
+
+
+
+.customer-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.approve-btn {
+  padding: 6px 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  font-weight: 500;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.approve-btn:hover {
+  background-color: #218838;
+}
+
+
+
+
+.customerrrrrnigga{
+  padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+}

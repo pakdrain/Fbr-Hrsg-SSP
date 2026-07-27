@@ -1,0 +1,36 @@
+.sidebar {
+  width: 250px;
+  height: calc(96vh - 60px); 
+  overflow-y: auto;
+  background-color: #1f2937;
+  padding: 15px;
+  margin-top: 30px;
+  box-sizing: border-box;
+}
+
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Body below the topbar */
+.layout-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden; 
+}
+
+/* Sidebar stays fixed */
+.layout-body > .sidebar {
+  width: 250px;
+  flex-shrink: 0;
+}
+
+/* Scroll only the main content */
+.main-scrollable-content {
+  flex: 1;
+  overflow-y: auto;
+  width: 100%;
+
+}

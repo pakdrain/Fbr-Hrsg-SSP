@@ -1,0 +1,352 @@
+.fbr-invoice-page {
+  padding: 30px;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9f9fb;
+}
+
+
+
+.loader-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(8px);
+  color: #fff;
+}
+
+/* New loader design: bouncing dots */
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+}
+
+.loader span {
+  width: 15px;
+  height: 15px;
+  margin: 0 5px;
+  background-color: #007bff;
+  border-radius: 50%;
+  animation: bounce 1.4s infinite ease-in-out both;
+}
+
+.loader span:nth-child(2) {
+  animation-delay: -0.32s;
+}
+
+.loader span:nth-child(3) {
+  animation-delay: -0.16s;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+.loader-container p {
+  margin-top: 25px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+
+
+
+.fbr-approved-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 8px 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+margin-left: 39%;  transition: background-color 0.3s ease;
+}
+
+.fbr-approved-btn:hover {
+  background-color: #218838;
+}
+
+
+
+@media (prefers-color-scheme: light) {
+    button {
+        background-color: red;
+        color: white;
+    }
+}
+
+
+
+.fbr-invoice-card {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+.fbr-invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fbr-invoice-header h2 {
+  font-size: 24px;
+  font-weight: 650;
+  margin: 0;
+  padding-bottom: 12px
+}
+
+.fbr-invoice-header p {
+  color: #777;
+  margin: 5px 0 0;
+}
+
+.fbr-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.fbr-filters input[type="text"],
+.fbr-filters input[type="date"],
+.fbr-filters select {
+  flex: 1 1 200px;
+  min-width: 180px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.fbr-export-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #28a745;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.fbr-invoice-table {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px #eee;
+}
+
+.fbr-table-header {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  background-color: #f4f6f8;
+  padding: 12px 15px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  color: #555;
+}
+
+.fbr-table-row {
+    display: grid
+;
+    grid-template-columns: repeat(6, 1fr);
+    padding: 12px 15px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    /* margin-right: -4%; */
+    align-items: center;
+    text-align: center;
+}
+
+.fbr-table-row:hover {
+  background-color: #f9f9f9;
+}
+
+.fbr-table-header,
+.fbr-table-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* Changed from 6 to 7 */
+}
+
+
+
+
+.fbr-no-invoices {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+}
+
+.fbr-no-invoices .icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.fbr-success-msg {
+  margin: 15px;
+  padding: 12px;
+  background-color: #e5ffe5;
+  color: #157015;
+  font-weight: bold;
+  border: 1px solid #b2d8b2;
+  border-radius: 6px;
+}
+
+
+
+
+.fbr-topbar {
+  background: linear-gradient(90deg, #5e2ced, #7c10f7);
+  padding: 10px 55px !important;
+  color: white;
+  margin-left: -39%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 0;
+  width: 155% !important;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  margin-top: -11%;
+  height: 60px;
+  box-sizing: border-box;
+}
+
+.fbr-topbar .fbr-branding .title {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.fbr-topbar .fbr-branding .subtitle {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.fbr-topbar .fbr-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.fbr-topbar .fbr-ntn-box {
+  background-color: #16a34a;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.fbr-topbar .fbr-profile {
+  background: #6c2bd9;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.fbr-topbar .fbr-avatar {
+  font-size: 18px;
+}
+
+.fbr-import-btn {
+  background-color: #e0e0e0;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.fbr-import-btn input {
+  display: none;
+}
+
+
+
+.fbr-status-filter {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  background: #fff;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+
+
+
+
+
+
+.fbr-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+
+
+.print-btn {
+  background-color: white;
+  border: none;
+  padding: 4px 8px;
+  color: white;
+  border-radius: 4px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.print-btn:hover {
+  background-color: #0056b3;
+}
+
+
+
+
+
+
+.fbr-actions input[type="checkbox"] {
+    transform: scale(0.9);
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #dc3545; /* Red icon */
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+  transition: color 0.2s ease-in-out;
+}
+
+.delete-btn:hover {
+  color: #a71d2a; /* Darker red on hover */
+}

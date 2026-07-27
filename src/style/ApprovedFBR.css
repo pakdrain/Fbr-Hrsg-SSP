@@ -1,0 +1,320 @@
+.invoice-page {
+  padding: 32px;
+  padding-top: 36px;
+  padding-left: 20px;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9f9fb;
+}
+
+
+/* Invoice Card Styling */
+.invoice-card {
+  background: white;
+    margin-top: 0% !important;  
+    border-radius: 12px;
+
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+  padding: 20px !important;
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.invoice-header h2 {
+  font-size: 25px;
+  font-weight: 650;
+  /* margin: 7px; */
+}
+
+.invoice-header p {
+  color: #777;
+  margin: 5px 0 0;
+}
+
+.new-invoice-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Invoice Stats */
+.invoice-stats {
+  display: flex;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.stat-box {
+  flex: 1;
+  background: white;
+  padding: 15px 20px;
+      height: 10vh;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #eee;
+}
+
+.stat-box .label {
+  font-size: 14px;
+  color: #666;
+}
+
+.stat-box .value {
+  font-size: 20px;
+  font-weight: 600;
+  padding-left: 10px;
+}
+
+.stat-box .green {
+  color: green;
+  padding-left: 10px;
+}
+
+.stat-box .orange {
+  color: rgb(75, 122, 253);
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filters input[type="text"],
+.filters input[type="date"],
+.filters select {
+  flex: 1 1 200px;
+  min-width: 180px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.export-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #28a745;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* Invoice Table */
+.invoice-table {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px #eee;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background-color: #f4f6f8;
+  padding: 12px 15px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  padding: 12px 15px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  align-items: center;
+}
+
+.table-row:hover {
+  background-color: #f9f9f9;
+}
+
+/* No Invoices Placeholder */
+.no-invoices {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+}
+
+.no-invoices .icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.create-btn-wrapper {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.create-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ✅ Icon Button Styling for Actions */
+.actions {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px;
+  transition: transform 0.2s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.2);
+}
+
+.icon-btn.view {
+  color: #007bff;
+}
+
+.icon-btn.edit {
+  color: #ffc107;
+}
+
+.icon-btn.delete {
+  color: #dc3545;
+}
+
+
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #444;
+  margin: 0 4px;
+  transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+  color: #007bff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =============================== */
+/* 🧾 INVOICE PAGE TOPBAR SECTION */
+/* =============================== */
+
+.topbar-FBR {
+    background: linear-gradient(90deg, #5e2ced, #7c10f7);
+    padding: 10px 135px !important;
+    color: white;
+    margin-left: -37%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 0;
+    width: 151% !important;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    margin-top: -11%;
+    height: 60px;
+    box-sizing: border-box;
+}
+
+.topbar-FBR .branding .title {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.topbar-FBR .branding .subtitle {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.topbar-FBR .topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.topbar-FBR .ntn-box {
+  background-color: #16a34a;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.topbar-FBR .profile {
+  background: #6c2bd9;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.topbar-FBR .avatar {
+  font-size: 18px;
+}
+
+
+.print-btn {
+  color: white;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.print-btn:hover {
+  background-color: #1d4ed8;
+}

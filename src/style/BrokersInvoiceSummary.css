@@ -1,0 +1,259 @@
+.invoice-summary-container {
+  /* margin: 20px auto; */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  width: 98%;  
+  background-color: #fdfdfd;
+  padding: 10px;
+  margin-left: 12px
+}
+
+
+.topbar-brokersinvoice {
+    background: linear-gradient(90deg, #5e2ced, #7c10f7);
+    padding: 10px 90px !important;
+    color: white;;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 0;
+    width: 100% !important;
+    position: sticky;
+    
+    margin-bottom: 11%;
+    top: 0;
+    z-index: 1000;
+    margin-top: -11%;
+    height: 60px;
+    box-sizing: border-box;
+}
+
+.topbar-brokersinvoice .branding .title {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.topbar-brokersinvoice .branding .subtitle {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.topbar-brokersinvoice .topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.topbar-brokersinvoice .ntn-box {
+  background-color: #16a34a;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.topbar-brokersinvoice .profile {
+  background: #6c2bd9;
+  padding: 6px 14px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.topbar-brokersinvoice .avatar {
+  font-size: 18px;
+}
+
+.summary-header {
+  background: #2f4f6f;
+  color: #fff;
+  padding: 16px 24px;
+  font-weight: 600;
+  font-size: 18px;
+  width: 100%;
+  border-radius: 6px;
+ margin-top: 4%;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.broker-section {
+  margin-bottom: 30px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  background-color: #fff;
+}
+
+.broker-name {
+  background-color: #e0f3cc;
+  font-weight: 600;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-bottom: 1px solid #ccc;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* .invoice-table th {
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: 600;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
+
+
+.invoice-table td {
+  padding: 8px;
+  border-bottom: 1px solid #e5e5e5;
+} */
+
+.invoice-table td,
+.invoice-table th {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.invoice-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.invoice-table tr:hover {
+  background-color: #f1f7ff;
+}
+
+.totals-row {
+  font-weight: 500;
+  background-color: #ffffff;
+  color: #000;
+}
+
+
+.grand-total-section {
+  background-color: #ffffff;
+  color: #000;
+  padding: 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+/* @media print {
+  .grand-total-section {
+    display: block !important;
+    visibility: visible !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+} */
+
+
+
+
+.summary-header {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+  color: red;
+}
+
+.broker-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #1177dd;
+  background-color: #cbcbcb;
+  padding: 8px;
+  border-radius: 6px;
+  border: 2px solid #d3d3d3;
+}
+
+.invoice-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+
+.invoice-table th,
+.invoice-table td {
+  border: 1px solid rgba(0, 0, 0, 0.5);
+   padding: 4px 6px; 
+  text-align: center;
+  font-size: 14px;
+  white-space: normal;      /* Allow text to wrap */
+  word-break: break-word;   /* Break long words */
+  max-width: 169px;
+  overflow: visible;  
+}
+
+.invoice-table th {
+  background-color: #d3d3d3;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: none;
+}
+
+.totals-row {
+  font-weight: bold;
+  background-color: #e5fba4;
+}
+
+.grand-total-section {
+  margin-top: 30px;
+}
+
+.grand-total-section h3 {
+  background-color: #e0f3cc;
+  padding: 10px;
+  font-weight: bold;
+}
+
+@media print {
+
+  .no-print {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+
+  
+  .invoice-summary-container {
+    width: 100% !important;
+    max-width: 100vw !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    background: #fff !important;
+  }
+
+  .invoice-table {
+    width: 100% !important;
+    table-layout: fixed !important;
+    word-break: break-word !important;
+    font-size: 10px !important;
+  }
+
+  .invoice-table th,
+  .invoice-table td {
+    max-width: 80px !important;
+    white-space: normal !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    padding: 4px !important;
+    font-size: 10px !important;
+  }
+}

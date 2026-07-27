@@ -1,0 +1,90 @@
+/* === TOPBAR STYLING === */
+.topbar {
+  background: linear-gradient(90deg, #47997a, #3a7ed3);
+  padding: 10px 40px !important;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 0;
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 60px;
+  box-sizing: border-box;
+}
+
+/* Branding Section */
+.branding .title {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+.branding .subtitle {
+  font-size: 13px;
+  opacity: 0.85;
+  margin-left: 20px;
+}
+
+/* Right side of Topbar */
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* NTN Box */
+.ntn-box {
+  background-color: #16a34a;
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Profile Bubble */
+.profile {
+  background: #dddddd;
+  padding: 6px 14px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.avatar {
+  font-size: 18px;
+}
+
+/* Optional Profile Info */
+.profile-info {
+  
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.username {
+  font-weight: 500;
+  
+}
+
+.user-role {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+/* === GLOBAL PAGE WRAPPERS (Important for layout consistency) === */
+.main-wrapper,
+.invoice-page,
+.page-container {
+  box-sizing: border-box;
+  background: #f9f9fb;
+  min-height: 100vh;
+}

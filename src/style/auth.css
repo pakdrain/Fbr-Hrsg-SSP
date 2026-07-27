@@ -1,0 +1,317 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background-image: url("https://thumbs.dreamstime.com/b/digital-invoice-processing-automation-person-works-laptop-multiple-icons-floating-above-symbolizing-efficient-online-394297314.jpg");
+
+  /* ✅ Ye add karo */
+  background-repeat: no-repeat;
+  background-size: cover;   /* ya contain, depend karta effect pe */
+  background-position: center;
+
+  padding: 16px !important;
+}
+
+.fbr-image {
+  width: 150px;
+  margin-top: 12px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* Main box */
+.form-box {
+
+  padding: 24px !important;
+  border-radius: 8px;
+  width: 40%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  color: white; 
+  position: relative;
+      margin-left: 54%;
+  z-index: 1;
+}
+
+
+
+ 
+
+
+/* Header */
+.form-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-header h1 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0;
+}
+
+.form-header p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 4px 0;
+}
+
+.secure-tag {
+  display: inline-block;
+  margin-top: 8px;
+  background-color: #dcfce7;
+  color: #15803d;
+  padding: 4px 12px;
+  font-size: 12px;
+  border-radius: 9999px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 16px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.tab.active {
+  border-bottom: 2px solid #2563eb;
+  color: #2563eb;
+}
+
+/* Form wrapper (auto height now) */
+.form-content {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Show/hide forms */
+.form.show {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;  animation: fadeIn 0.3s ease-in-out;
+}
+
+.form.hide {
+  display: none;
+}
+
+/* 👇 Only Login form compact spacing */
+.form.show.compact {
+  gap: 12px;
+  padding-top: 4px;
+}
+
+
+.form.show.compact .btn {
+  margin-top: 4px;
+}
+
+/* Input layout */
+.form-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+
+
+.gradient-text {
+    margin-left: 34%;
+    font-size: 73%;
+    color: grey;
+}
+
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 4px;
+  color: #374151;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Buttons */
+.btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.login-bg {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.login-bg::before {
+  content: "";
+  position: absolute;
+  top: 0; 
+  left: 0; 
+  right: 0; 
+  bottom: 0;
+  background-image: url("https://thumbs.dreamstime.com/b/digital-invoice-processing-automation-person-works-laptop-multiple-icons-floating-above-symbolizing-efficient-online-394297314.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: blur(4px);
+  z-index: -1;
+}
+
+
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.left-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fbr-image-large {
+  width: 100%;
+  max-width: 577px;
+  height: auto;
+  object-fit: contain;
+  margin-right: 94px;
+}
+
+.form-box {
+  flex: 1;
+  max-width: 460px;
+  width: 100%;
+  margin-right: 99px;
+}
+
+
+@media (max-width: 991px) {
+  .auth-wrapper {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .left-image-container,
+  .form-box {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 90%;
+  }
+
+  .fbr-image-large {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+  .form-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .form-box {
+    width: 100%;
+    padding: 20px;
+  }
+} 
+
+
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 36px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #555;
+}
+
+.toggle-password:hover {
+  color: #111;
+}
